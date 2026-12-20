@@ -1,1 +1,10 @@
-
+{
+  "name": "maanwin-analysis-api",
+  "version": "1.0.0",
+  "description": "WinGo Live Analysis API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
